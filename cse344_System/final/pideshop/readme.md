@@ -2,7 +2,7 @@
 # PideShop
 
 Welcome to the PideShop project, a multi-threaded simulation of a food production and delivery system, a pide (a Turkish pastry) restaurant management. The aim is to simulate the environment of a pide shop where orders are placed by customers and processed by cooks, with ingredients supplied in real-time. 
-The multi-threaded server application is implemented i C for managing this Pide shop. The synchronization of common resources is managed using semaphores/mutexes and condition variaables.
+The multi-threaded server application is implemented in C for managing this pide shop. The synchronization of common resources is managed using semaphores/mutexes and condition variables.
 
 ## Project Overview
 
@@ -67,7 +67,7 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE) f
 
 ## Authors
 
-- **Your Name** - *Initial work* - [YourGithub](https://github.com/yourgithub)
+- **Hilal Saygın** - [hilalsaygin](https://github.com/hilalsaygin)
 
 ## Acknowledgments
 
